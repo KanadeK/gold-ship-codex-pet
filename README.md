@@ -3,7 +3,7 @@
 [![CI](https://github.com/KanadeK/gold-ship-codex-pet/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/gold-ship-codex-pet/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/KanadeK/gold-ship-codex-pet/actions/workflows/security.yml/badge.svg)](https://github.com/KanadeK/gold-ship-codex-pet/actions/workflows/security.yml)
 [![Pages](https://github.com/KanadeK/gold-ship-codex-pet/actions/workflows/pages.yml/badge.svg)](https://kanadek.github.io/gold-ship-codex-pet/)
-[![License: MIT](https://img.shields.io/badge/code-MIT-2f855a.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 An unofficial, non-commercial Gold Ship fan pet for Codex. The repository ships
 a complete format-v2 animation atlas and two reusable QA tools for any v2 pet:

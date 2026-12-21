@@ -1,6 +1,6 @@
 # Fan-art asset notice
 
-The MIT license in this repository applies to code, tests, scripts, workflows,
+The MITNC-1.0 license in this repository applies to code, tests, scripts, workflows,
 and documentation. It does not grant rights in Gold Ship, *Umamusume: Pretty
 Derby*, Cygames marks, or other third-party intellectual property.
 
